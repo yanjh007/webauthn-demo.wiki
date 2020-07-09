@@ -68,7 +68,7 @@ One Time Password，一次性密码是一种一次性密钥生成算法。OTP本
 
 
 # 实现过程
-根据技术标准和规范，整个系统的应用，分为两个主要流程：注册和登录。这个过程在Mozilla开发站点有详细的描述
+根据技术标准和规范，整个系统的应用，分为两个主要流程：注册和认证(登录)。这个过程在Mozilla开发站点有详细的描述
 
 https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API
 
@@ -77,17 +77,48 @@ https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API
 ![Webauthn注册](https://mdn.mozillademos.org/files/16189/WebAuthn_Registration_r4.png)
 
 说明：
+
 0 注册请求，包括用户登录名称和显示名称信息
+
 1 服务器收到请求，基于请求构造用户信息结构，响应信息包括用户信息(id,name)、挑战信息和信任域信息(Relying Party)
+
 2 浏览器基于响应信息调用认证器的凭据创建方法(authenticatorMakeCredential() )
+
 3 认证器创建新的密钥对和证明（签名？）
+
 4 认证器将新的公钥、凭据标识和证明信息返回浏览器
-5 
+
+5 浏览器创建响应信息，返回给服务器
+
+6 服务器验证响应信息，完成注册过程(如记录用户公钥)
+
+包括：验证挑战信息未被修改，确认来源不变，验证客户端数据签名有效
+
+7 服务器响应注册过程（成功或错误）
 
 
-## 登录
+## 认证
 
-![Webauthn登录](https://mdn.mozillademos.org/files/15802/MDN%20Webauthn%20Authentication%20(r1).png)
+![Webauthn认证](https://mdn.mozillademos.org/files/15802/MDN%20Webauthn%20Authentication%20(r1).png)
+
+0 客户端请求认证信息，主要包括登录名称
+
+1 服务器响应挑战信息
+
+2 浏览器基于认证信息和挑战信息，调用认证器的凭据获取方法(authenticatorGetCredential)
+
+3 认证器获取凭据，并创建证明
+
+4 认证器返回数据到浏览器
+
+5 浏览器创建响应信息，并返回到服务器
+
+6 服务器验证和完成认证过程
+
+包括：使用公钥验证响应的签名信息，并使用签名确认挑战信息是服务器生成的，确认认证域是匹配的
+
+7 服务器响应认证过程（成功或错误），可能包括颁发应用Token等等
+
 
 
 系统实现，在大的组成方面，也分为两个部分， 客户端和服务端
