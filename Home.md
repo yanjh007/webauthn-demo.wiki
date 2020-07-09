@@ -3,9 +3,13 @@ Welcome to the webauthn-demo wiki!
 
 # 缘起
 本项目的基本内容，来自Fido Alliance的webauthn-demo:
+
 https://github.com/fido-alliance/webauthn-demo
+
 但这个Demo是其实不是一个完整的Demo项目，而是一个WorkShop的配套和基础项目。
+
 https://slides.com/fidoalliance/jan-2018-fido-seminar-webauthn-tutorial#/
+
 这个WorkShop很好的解释了如何使用NodeJS和HTML/JS建立一个基本的Webauthn应用的架构、流程和基本算法。
 
 因此，本项目在其工作的基础上，完善为一个可以具备完整功能的Demo，同时，对其项目结构和依赖进行了优化，使其更容易移植和适应笔者的运行环境。主要的改进包括：
@@ -41,12 +45,20 @@ FIDO2 几乎解决了传统身份验证的所有问题:
 * Webauthn
 Webauthn已经成为新的Web认证标准（由W3C在2019年正式发布）。WebAuthn 是 FIDO 联盟指导下的 FIDO2 项目的核心组成部分。该项目的目标是标准化用户对基于 Web 的应用程序和服务的公钥认证的接口。在此之前，该技术已经发展多年，并得到了广泛支持，包括Windows 10, Android, Chrome, Edge, Firefox等主流浏览器平台。
 
+
 ![FIDO2和Webauthn的关系](https://media.fidoalliance.org/wp-content/uploads/2019/04/FIDO2-Graphic-v3.jpg)
 
+
 * CTAP
+Client to Authenticator Protocol, 客户端到认证器协议，CTAP实现了客户端到认证器的关联。
+
+* Authenticator
+认证器，在FIDO技术规范中，认证器是关键的一个环节，它提供了硬件和等效的机制，它的本质是一个内置认证算法和私钥认证程序的认证载体。在认证过程中，认证计算和私钥不会离开此硬件，从而保证了认证过程的安全。
+认证器的形式可以是USB Key，蓝牙设备或NFC等等，本案中使用的是yubico的Security Key。
+
 
 * OTP
-One Time Password，一次性密码是一种。
+One Time Password，一次性密码是一种一次性密钥生成算法。OTP本身和Webauthn或FIDO没有直接的关联。但它基于标准OTP算法，程序的实现和集成更加简单。
 
 
 
