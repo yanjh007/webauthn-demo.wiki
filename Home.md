@@ -21,6 +21,28 @@ https://slides.com/fidoalliance/jan-2018-fido-seminar-webauthn-tutorial#/
 
 # 背景和原理
 
+本项目的主要技术背景是Webauthn。它的出现主要的目的包括：
+* 提供一种无密码的认证方式和机制，或者在密码认证基础上的多因子认证加强
+* 支持现代操作系统和浏览器应用平台
+* 支持多种认证和硬件设备
+* 提供良好的应用体验和简便过程
+
+相关的名词解释和说明：
+* Webauthn
+Webauthn已经成为新的Web认证标准（由W3C在2019年正式发布）。WebAuthn 是 FIDO 联盟指导下的 FIDO2 项目的核心组成部分。该项目的目标是标准化用户对基于 Web 的应用程序和服务的公钥认证的接口。在此之前，该技术已经发展多年，并得到了广泛支持，包括Windows 10, Android, Chrome, Edge, Firefox等主流浏览器平台。
+
+![Webauthn标识](https://webauthn.io/dist/images/shield.svg)
+
+
+FIDO2
+
+CTAP
+
+OTP: 
+One Time Password，一次性密码是一种。
+
+
+
 
 
 # 实现过程
