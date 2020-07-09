@@ -68,14 +68,21 @@ One Time Password，一次性密码是一种一次性密钥生成算法。OTP本
 
 
 # 实现过程
-根据技术标准和规范，整个系统的应用，分为两个主要流程：注册和登录。
+根据技术标准和规范，整个系统的应用，分为两个主要流程：注册和登录。这个过程在Mozilla开发站点有详细的描述
+
+https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API
 
 ## 注册
 
-
+![Webauthn注册](https://mdn.mozillademos.org/files/16189/WebAuthn_Registration_r4.png)
 
 ## 登录
 
+![Webauthn登录](https://mdn.mozillademos.org/files/15802/MDN%20Webauthn%20Authentication%20(r1).png)
+
+0 注册请求，包括用户登录名称和显示名称信息
+1 服务器收到请求，基于请求构造用户信息结构，响应信息包括用户信息(id,name)、挑战信息和信任域信息(Relying Party)
+2 
 
 系统实现，在大的组成方面，也分为两个部分， 客户端和服务端
 
