@@ -42,6 +42,9 @@ FIDO2 几乎解决了传统身份验证的所有问题:
 私密性：由于 FIDO 密钥对于每个网址都是唯一的，因此它们不能用于跨站点跟踪用户。
 可扩展性：网站可以通过简单的 API 调用，在用户每天使用的数十亿设备上的所有受支持的浏览器和平台上启用 FIDO2。
 
+![USB认证器](https://www.ilsoftware.it/public/shots/un_mondo_senza_password_phishing_0418.jpg)
+
+
 * Webauthn
 Webauthn已经成为新的Web认证标准（由W3C在2019年正式发布）。WebAuthn 是 FIDO 联盟指导下的 FIDO2 项目的核心组成部分。该项目的目标是标准化用户对基于 Web 的应用程序和服务的公钥认证的接口。在此之前，该技术已经发展多年，并得到了广泛支持，包括Windows 10, Android, Chrome, Edge, Firefox等主流浏览器平台。
 
