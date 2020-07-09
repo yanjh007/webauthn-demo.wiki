@@ -21,24 +21,31 @@ https://slides.com/fidoalliance/jan-2018-fido-seminar-webauthn-tutorial#/
 
 # 背景和原理
 
-本项目的主要技术背景是Webauthn。它的出现主要的目的包括：
+本项目的主要技术背景是FIDO2。它的出现主要的目的包括：
 * 提供一种无密码的认证方式和机制，或者在密码认证基础上的多因子认证加强
 * 支持现代操作系统和浏览器应用平台
 * 支持多种认证和硬件设备
-* 提供良好的应用体验和简便过程
+* 提供更好的安全性
+* 提供良好的应用体验和简便的认证过程
+
 
 相关的名词解释和说明：
+* FIDO2
+Fast Identity Online,快速在线标识版本2，是一种基于硬件验证器实现的安全身份认证的机制和体系。由FIDO联盟(FIDO Alliance，其核心成员包括Google、Facebook、ebay、Softbank等业界巨头)倡导。FIDO2是Webauthn的超集，增加了CTAP部分，提供了更广泛完善的技术框架。
+FIDO2 几乎解决了传统身份验证的所有问题:
+安全性：FIDO2 加密登录认证在每个网站上都是唯一的，生物识别技术或密码等秘密永远不会离开用户的设备，也不会存储在服务器上。这种安全模块消除了网络钓鱼、各种形式的密码窃取和反复攻击的风险。
+便捷性：用户可以使用指纹识别器、相机传感器、FIDO 安全密钥或个人移动设备等便捷方法进行登录。
+私密性：由于 FIDO 密钥对于每个网址都是唯一的，因此它们不能用于跨站点跟踪用户。
+可扩展性：网站可以通过简单的 API 调用，在用户每天使用的数十亿设备上的所有受支持的浏览器和平台上启用 FIDO2。
+
 * Webauthn
 Webauthn已经成为新的Web认证标准（由W3C在2019年正式发布）。WebAuthn 是 FIDO 联盟指导下的 FIDO2 项目的核心组成部分。该项目的目标是标准化用户对基于 Web 的应用程序和服务的公钥认证的接口。在此之前，该技术已经发展多年，并得到了广泛支持，包括Windows 10, Android, Chrome, Edge, Firefox等主流浏览器平台。
 
-![Webauthn标识](https://webauthn.io/dist/images/shield.svg)
+![FIDO2和Webauthn的关系](https://media.fidoalliance.org/wp-content/uploads/2019/04/FIDO2-Graphic-v3.jpg)
 
+* CTAP
 
-FIDO2
-
-CTAP
-
-OTP: 
+* OTP
 One Time Password，一次性密码是一种。
 
 
