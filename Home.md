@@ -76,13 +76,19 @@ https://developer.mozilla.org/en-US/docs/Web/API/Web_Authentication_API
 
 ![Webauthn注册](https://mdn.mozillademos.org/files/16189/WebAuthn_Registration_r4.png)
 
+说明：
+0 注册请求，包括用户登录名称和显示名称信息
+1 服务器收到请求，基于请求构造用户信息结构，响应信息包括用户信息(id,name)、挑战信息和信任域信息(Relying Party)
+2 浏览器基于响应信息调用认证器的凭据创建方法(authenticatorMakeCredential() )
+3 认证器创建新的密钥对和证明（签名？）
+4 认证器将新的公钥、凭据标识和证明信息返回浏览器
+5 
+
+
 ## 登录
 
 ![Webauthn登录](https://mdn.mozillademos.org/files/15802/MDN%20Webauthn%20Authentication%20(r1).png)
 
-0 注册请求，包括用户登录名称和显示名称信息
-1 服务器收到请求，基于请求构造用户信息结构，响应信息包括用户信息(id,name)、挑战信息和信任域信息(Relying Party)
-2 
 
 系统实现，在大的组成方面，也分为两个部分， 客户端和服务端
 
